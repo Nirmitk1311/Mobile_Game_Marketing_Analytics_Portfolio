@@ -21,14 +21,14 @@
     "installs": 0,
     "spend_usd": 0.04
   },
-  "players": 464,
-  "tracking_coverage": 0.9547413793103449,
+  "players": 467,
+  "tracking_coverage": 0.9807280513918629,
   "flagged_share": 0.0,
   "ghost_install_disputes": [],
   "lowest_tracking_coverage": {
     "source": "Search Network",
     "platform": "Android",
-    "tracking_coverage": 0.8918918918918919
+    "tracking_coverage": 0.9583333333333334
   },
   "paused_resumed_excluded": 23,
   "paused_today": 0,
@@ -39,7 +39,7 @@
       "2025-10-20",
       "2025-11-02"
     ],
-    "d7_roas": 0.18594862826303873,
-    "d30_roas": 0.19104545991008876
+    "d7_roas": 0.18597641706812015,
+    "d30_roas": 0.1910738924712724
   }
 }
