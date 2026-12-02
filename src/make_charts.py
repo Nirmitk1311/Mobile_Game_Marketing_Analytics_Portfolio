@@ -124,6 +124,10 @@ def main() -> None:
     parser.add_argument("--output", type=Path, default=Path("outputs/charts"))
     args = parser.parse_args()
     for month in sorted(p.name for p in args.analysis.iterdir() if p.is_dir()):
+        overall = json.loads((args.analysis / month / "overall_summary.json").read_text(encoding="utf-8"))
+        if overall.get("d7_retention") is None:   # same rule as build_reports: month too new (partial first day)
+            print(f"{month}: charts skipped until the first cohort reaches Day 7 (month still refreshing daily)")
+            continue
         create_charts(month, args.analysis, args.output)
     print(f"Charts written to {args.output.resolve()}")
 

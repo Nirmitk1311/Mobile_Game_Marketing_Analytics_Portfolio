@@ -200,3 +200,23 @@ class RetentionRuleTests(unittest.TestCase):
         m = _player_metrics(players, events).set_index("device_id")
         self.assertEqual(int(m.loc["a", "d1_returned"]), 0)
         self.assertEqual(int(m.loc["b", "d1_returned"]), 1)
+
+
+class PartialMonthTests(unittest.TestCase):
+    """A new month can start with only a partial first day: spend not reported yet (0) and no creative rows.
+    The pipeline must not crash: ROAS is empty when spend is 0, charts/reports wait until Day 7 (fix 2026-12-02)."""
+
+    def test_overall_roas_safe_when_no_spend(self):
+        for month in MONTHS:
+            o = json.loads((ROOT / "outputs" / "analysis" / month / "overall_summary.json").read_text(encoding="utf-8"))
+            if o["spend_usd"] > 0:
+                self.assertAlmostEqual(o["roas"], o["total_revenue_usd"] / o["spend_usd"], places=9)
+            else:
+                self.assertIsNone(o["roas"], month)
+
+    def test_empty_month_file_keeps_dates(self):
+        frames = [pd.DataFrame({"date": pd.to_datetime(["2025-11-30"]), "impressions": [5]}),
+                  pd.read_csv(__import__("io").StringIO("date,impressions\n"), parse_dates=["date"])]
+        combined = pd.concat(frames)
+        combined["date"] = pd.to_datetime(combined["date"])   # same step as weekly_review.py
+        self.assertTrue(pd.api.types.is_datetime64_any_dtype(combined["date"]))

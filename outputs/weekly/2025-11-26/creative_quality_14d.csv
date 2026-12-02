@@ -1,79 +1,79 @@
 source,campaign,creative,impressions,clicks,installs,spend_usd,days_live,cpi_usd,ipm,ctr,acquired_players,tracked_players,flagged_players,d1_eligible,d1_returned,d7_eligible,d7_returned,levels_completed,total_revenue_usd,d1_retention,d7_retention,levels_per_player,revenue_per_player_usd,tracking_coverage,flagged_share,est_installs,est_spend_usd,actual_spend_usd,mature_revenue_usd,mature_spend_usd,roas,decision,decision_detail,last_delivery_date
-Game Network,Game iOS A,Concept 307,9864,8875,239,419.43,12,1.7549372384937239,24.229521492295216,0.8997364152473641,225.0,221.0,0.0,219.0,54.0,136.0,13.0,5303.0,107.422,0.2465753424657534,0.09558823529411764,23.56888888888889,0.4774311111111111,0.9822222222222222,0.0,8.2,14.390485355648535,419.43,72.0952,257.11,0.2804060518844075,,,
-Game Network,Game iOS B,Concept 326,24273,22301,319,263.54,12,0.8261442006269593,13.142174432497013,0.918757467144564,289.0,286.0,0.0,277.0,80.0,88.0,8.0,9573.0,79.25,0.2888086642599278,0.09090909090909091,33.12456747404844,0.2742214532871972,0.9896193771626297,0.0,24.0,19.827460815047022,263.54,24.6485,100.56,0.24511237072394587,,,
-Game Network,Game Android E,Concept 312,930,611,34,76.08,11,2.2376470588235295,36.55913978494624,0.656989247311828,28.0,26.0,0.0,28.0,3.0,8.0,1.0,434.0,9.9343,0.10714285714285714,0.125,15.5,0.35479642857142857,0.9285714285714286,0.0,0.0,0.0,76.08,1.9198,18.85,0.10184615384615384,,,
-Game Network,Game iOS A,Concept 23,1198,1153,25,49.59,12,1.9836,20.868113522537563,0.9624373956594324,28.0,27.0,0.0,28.0,6.0,19.0,0.0,498.0,11.3482,0.21428571428571427,0.0,17.785714285714285,0.4052928571428572,0.9642857142857143,0.0,1.0,1.9836,49.59,8.7752,30.09,0.2916317713526088,,,
-Game Network,Game iOS B,Concept 336,3694,3354,39,33.8,8,0.8666666666666666,10.557661072008663,0.907958852192745,46.0,45.0,0.0,36.0,8.0,0.0,0.0,1148.0,8.8979,0.2222222222222222,,24.956521739130434,0.19343260869565218,0.9782608695652174,0.0,5.8,5.026666666666666,33.8,0.0,0.42,0.0,,,
-Search Network,Search Android A,Concept 267,1193,35,23,33.47,12,1.4552173913043478,19.279128248114,0.02933780385582565,,,,,,,,,,,,,,,,1.4,2.037304347826087,33.47,0.0,13.690000000000001,0.0,,,
-Game Network,Game iOS B,Concept 309,2744,2427,37,27.77,12,0.7505405405405405,13.48396501457726,0.8844752186588921,33.0,33.0,0.0,31.0,5.0,22.0,2.0,834.0,5.3293,0.16129032258064516,0.09090909090909091,25.272727272727273,0.16149393939393938,1.0,0.0,1.8,1.350972972972973,27.77,3.4976,16.89,0.20708111308466545,,,
-Game Network,Game Android E,Concept 313,483,403,9,26.259999999999998,5,2.9177777777777774,18.633540372670808,0.8343685300207039,13.0,13.0,0.0,13.0,1.0,13.0,0.0,257.0,6.0316,0.07692307692307693,0.0,19.76923076923077,0.4639692307692308,1.0,0.0,0.0,0.0,26.259999999999998,6.0316,26.259999999999998,0.2296877380045697,,,
-Game Network,Game iOS A,Concept 325,708,605,9,24.05,11,2.6722222222222225,12.711864406779661,0.8545197740112994,11.0,11.0,0.0,7.0,4.0,3.0,1.0,368.0,6.2261,0.5714285714285714,0.3333333333333333,33.45454545454545,0.5660090909090909,1.0,0.0,1.0,2.6722222222222225,24.05,1.9314,9.09,0.21247524752475247,,,
-Game Network,Game iOS A,Concept 241,416,392,6,17.09,5,2.848333333333333,14.423076923076923,0.9423076923076923,3.0,3.0,0.0,3.0,0.0,3.0,0.0,48.0,0.9464,0.0,0.0,16.0,0.3154666666666667,1.0,0.0,0.0,0.0,17.09,0.9464,17.09,0.05537741369221767,,,
-Game Network,Game iOS B,Concept 24,2271,2100,16,16.13,12,1.008125,7.045354469396742,0.9247027741083224,13.0,13.0,0.0,8.0,3.0,5.0,0.0,371.0,2.5814999999999997,0.375,0.0,28.53846153846154,0.19857692307692304,1.0,0.0,1.4,1.4113749999999998,16.13,1.3308999999999997,8.6,0.15475581395348834,,,
-Game Network,Game iOS B,Concept 222,1011,996,12,14.290000000000001,5,1.1908333333333334,11.869436201780415,0.9851632047477745,11.0,11.0,0.0,11.0,1.0,11.0,0.0,92.0,1.0047,0.09090909090909091,0.0,8.363636363636363,0.09133636363636363,1.0,0.0,0.0,0.0,14.290000000000001,1.0047,14.290000000000001,0.07030790762771168,,,
-Search Network,Search Android A,Concept 239,161,17,4,14.22,12,3.555,24.84472049689441,0.10559006211180125,,,,,,,,,,,,,,,,0.2,0.7110000000000001,14.22,0.0,4.48,0.0,,,
-Game Network,Game iOS A,Concept 335,627,537,8,12.5,8,1.5625,12.759170653907496,0.8564593301435407,10.0,9.0,0.0,10.0,4.0,0.0,0.0,374.0,15.8983,0.4,,37.4,1.58983,0.9,0.0,1.2,1.875,12.5,0.0,0.93,0.0,,,
-Game Network,Game Android E,Concept 349,66,45,4,8.48,7,2.12,60.60606060606061,0.6818181818181818,3.0,3.0,0.0,1.0,1.0,0.0,0.0,55.0,1.9973,1.0,,18.333333333333332,0.6657666666666667,1.0,0.0,0.8,1.6960000000000002,8.48,0.0,0.0,,,,
-Game Network,Game Android E,Concept 338,114,74,2,5.4799999999999995,8,2.7399999999999998,17.54385964912281,0.6491228070175439,1.0,1.0,0.0,1.0,0.0,0.0,0.0,15.0,0.0,0.0,,15.0,0.0,1.0,0.0,0.2,0.5479999999999999,5.4799999999999995,0.0,0.88,0.0,,,
-Search Network,Search Android A,Concept 277,93,0,0,4.87,8,,0.0,0.0,,,,,,,,,,,,,,,,0.0,0.0,4.87,0.0,3.39,0.0,,,
-Search Network,Search Android A,Concept 35,66,6,1,2.91,12,2.91,15.151515151515152,0.09090909090909091,,,,,,,,,,,,,,,,0.2,0.5820000000000001,2.91,0.0,0.6599999999999999,0.0,,,
-Game Network,Game Android E,Concept 350,35,24,1,2.52,6,2.52,28.571428571428573,0.6857142857142857,3.0,3.0,0.0,1.0,0.0,0.0,0.0,62.0,1.0918,0.0,,20.666666666666668,0.3639333333333334,1.0,0.0,0.25,0.63,2.52,0.0,0.0,,,,
-Search Network,Search Android A,Concept 58,31,0,0,2.46,11,,0.0,0.0,,,,,,,,,,,,,,,,0.0,0.09,2.46,0.0,1.32,0.0,,,
-Game Network,Game iOS B,Concept 337,866,723,4,2.34,8,0.585,4.618937644341801,0.8348729792147807,6.0,6.0,0.0,5.0,2.0,0.0,0.0,172.0,1.2032999999999998,0.4,,28.666666666666668,0.20054999999999998,1.0,0.0,0.0,0.0,2.34,0.1708,0.6,0.2846666666666667,,,
-Search Network,Search Android A,Concept 229,10,1,1,1.56,8,1.56,100.0,0.1,,,,,,,,,,,,,,,,0.0,0.0,1.56,0.0,1.28,0.0,,,
-Game Network,Game iOS B,Concept 310,60,52,0,1.4300000000000002,5,,0.0,0.8666666666666667,1.0,1.0,0.0,1.0,1.0,1.0,0.0,42.0,0.2838,1.0,0.0,42.0,0.2838,1.0,0.0,0.0,0.0,1.4300000000000002,0.2838,1.4300000000000002,0.19846153846153844,,,
-Search Network,Search Android A,Concept 266,4,1,0,1.4,1,,0.0,0.25,,,,,,,,,,,,,,,,0.0,0.0,1.4,0.0,1.4,0.0,,,
-Search Network,Search Android A,Concept 302,3,0,0,1.37,3,,0.0,0.0,,,,,,,,,,,,,,,,0.0,0.0,1.37,0.0,1.37,0.0,,,
-Search Network,Search Android A,Concept 149,76,3,2,1.33,12,0.665,26.31578947368421,0.039473684210526314,,,,,,,,,,,,,,,,0.0,0.0,1.33,0.0,1.08,0.0,,,
-Search Network,Search Android A,Concept 317,41,0,0,1.2,10,,0.0,0.0,,,,,,,,,,,,,,,,0.0,0.0,1.2,0.0,0.8200000000000001,0.0,,,
-Search Network,Search Android A,Concept 276,34,0,0,1.1,8,,0.0,0.0,,,,,,,,,,,,,,,,0.0,0.0,1.1,0.0,1.0,0.0,,,
-Game Network,Game Android E,Concept 311,85,64,0,1.08,5,,0.0,0.7529411764705882,,,,,,,,,,,,,,,,0.0,0.0,1.08,0.0,1.08,0.0,,,
-Search Network,Search Android A,Concept 303,3,1,0,0.83,2,,0.0,0.3333333333333333,,,,,,,,,,,,,,,,0.0,0.0,0.83,0.0,0.83,0.0,,,
-Search Network,Search Android A,Concept 297,1,0,0,0.61,1,,0.0,0.0,,,,,,,,,,,,,,,,0.0,0.0,0.61,0.0,0.61,0.0,,,
-Search Network,Search Android A,Concept 287,3,0,0,0.53,3,,0.0,0.0,,,,,,,,,,,,,,,,0.0,0.0,0.53,0.0,0.53,0.0,,,
-Search Network,Search Android A,Concept 66,6,1,0,0.42,6,,0.0,0.16666666666666666,,,,,,,,,,,,,,,,0.0,0.0,0.42,0.0,0.42,0.0,,,
-Search Network,Search Android A,Concept 148,13,0,0,0.39,7,,0.0,0.0,,,,,,,,,,,,,,,,0.0,0.0,0.39,0.0,0.39,0.0,,,
-Search Network,Search Android A,Concept 73,34,1,0,0.35,12,,0.0,0.029411764705882353,,,,,,,,,,,,,,,,0.0,0.032,0.35,0.0,0.01,0.0,,,
-Search Network,Search Android A,Concept 343,9,0,0,0.31999999999999995,4,,0.0,0.0,,,,,,,,,,,,,,,,0.0,0.0,0.31999999999999995,0.0,0.0,,,,
-Search Network,Search Android A,Concept 45,44,1,0,0.16,12,,0.0,0.022727272727272728,,,,,,,,,,,,,,,,0.0,0.006,0.16,0.0,0.1,0.0,,,
-Search Network,Search Android A,Concept 323,10,0,0,0.12,7,,0.0,0.0,,,,,,,,,,,,,,,,0.0,0.0,0.12,0.0,0.11,0.0,,,
-Search Network,Search Android A,Concept 305,9,0,0,0.11,6,,0.0,0.0,,,,,,,,,,,,,,,,0.0,0.0,0.11,0.0,0.11,0.0,,,
-Search Network,Search Android A,Concept 320,11,0,0,0.11,6,,0.0,0.0,,,,,,,,,,,,,,,,0.0,0.0,0.11,0.0,0.0,,,,
-Search Network,Search Android A,Concept 318,1,0,0,0.08,1,,0.0,0.0,,,,,,,,,,,,,,,,0.0,0.0,0.08,0.0,0.08,0.0,,,
-Search Network,Search Android A,Concept 347,5,0,0,0.07,3,,0.0,0.0,,,,,,,,,,,,,,,,0.0,0.0,0.07,0.0,0.0,,,,
-Search Network,Search Android A,Concept 324,8,0,0,0.05,5,,0.0,0.0,,,,,,,,,,,,,,,,0.0,0.0,0.05,0.0,0.03,0.0,,,
-Search Network,Search Android A,Concept 329,1,0,0,0.01,1,,0.0,0.0,,,,,,,,,,,,,,,,0.0,0.0,0.01,0.0,0.0,,,,
-Search Network,Search Android A,Concept 341,27,0,0,0.01,7,,0.0,0.0,,,,,,,,,,,,,,,,0.0,0.0,0.01,0.0,0.0,,,,
-Search Network,Search Android A,Concept 193,3,0,0,0.01,2,,0.0,0.0,,,,,,,,,,,,,,,,0.0,0.0,0.01,0.0,0.01,0.0,,,
-Search Network,Search Android A,Concept 252,3,0,0,0.01,3,,0.0,0.0,,,,,,,,,,,,,,,,0.0,0.0,0.01,0.0,0.01,0.0,,,
-Search Network,Search Android A,Concept 321,6,0,0,0.01,4,,0.0,0.0,,,,,,,,,,,,,,,,0.0,0.0,0.01,0.0,0.01,0.0,,,
-Search Network,Search Android A,Concept 280,1,0,0,0.01,1,,0.0,0.0,,,,,,,,,,,,,,,,0.0,0.0,0.01,0.0,0.01,0.0,,,
-Search Network,Search Android A,Concept 295,1,0,0,0.01,1,,0.0,0.0,,,,,,,,,,,,,,,,0.0,0.0,0.01,0.0,0.01,0.0,,,
-Search Network,Search Android A,Concept 322,7,0,0,0.01,5,,0.0,0.0,,,,,,,,,,,,,,,,0.0,0.0,0.01,0.0,0.01,0.0,,,
-Game Network,Game iOS A,Concept 308,8,8,0,0.0,1,,0.0,1.0,,,,,,,,,,,,,,,,0.0,0.0,0.0,0.0,0.0,,,,
-Game Network,Game iOS A,Concept 334,122,112,0,0.0,8,,0.0,0.9180327868852459,,,,,,,,,,,,,,,,0.0,0.0,0.0,0.0,0.0,,,,
-Search Network,Search Android A,Concept 289,2,0,0,0.0,1,,0.0,0.0,,,,,,,,,,,,,,,,0.0,0.0,0.0,0.0,0.0,,,,
-Search Network,Search Android A,Concept 269,4,0,0,0.0,3,,0.0,0.0,,,,,,,,,,,,,,,,0.0,0.0,0.0,0.0,0.0,,,,
-Search Network,Search Android A,Concept 270,3,0,0,0.0,3,,0.0,0.0,,,,,,,,,,,,,,,,0.0,0.0,0.0,0.0,0.0,,,,
-Search Network,Search Android A,Concept 292,12,0,0,0.0,6,,0.0,0.0,,,,,,,,,,,,,,,,0.0,0.0,0.0,0.0,0.0,,,,
-Search Network,Search Android A,Concept 296,4,0,0,0.0,3,,0.0,0.0,,,,,,,,,,,,,,,,0.0,0.0,0.0,0.0,0.0,,,,
-Search Network,Search Android A,Concept 271,1,0,0,0.0,1,,0.0,0.0,,,,,,,,,,,,,,,,0.0,0.0,0.0,0.0,0.0,,,,
-Search Network,Search Android A,Concept 281,1,0,0,0.0,1,,0.0,0.0,,,,,,,,,,,,,,,,0.0,0.0,0.0,0.0,0.0,,,,
-Search Network,Search Android A,Concept 282,2,0,0,0.0,1,,0.0,0.0,,,,,,,,,,,,,,,,0.0,0.0,0.0,0.0,0.0,,,,
-Search Network,Search Android A,Concept 286,4,0,0,0.0,3,,0.0,0.0,,,,,,,,,,,,,,,,0.0,0.0,0.0,0.0,0.0,,,,
-Search Network,Search Android A,Concept 304,1,0,0,0.0,1,,0.0,0.0,,,,,,,,,,,,,,,,0.0,0.0,0.0,0.0,0.0,,,,
-Search Network,Search Android A,Concept 333,1,0,0,0.0,1,,0.0,0.0,,,,,,,,,,,,,,,,0.0,0.0,0.0,0.0,0.0,,,,
-Search Network,Search Android A,Concept 331,3,0,0,0.0,2,,0.0,0.0,,,,,,,,,,,,,,,,0.0,0.0,0.0,0.0,0.0,,,,
-Search Network,Search Android A,Concept 332,2,0,0,0.0,2,,0.0,0.0,,,,,,,,,,,,,,,,0.0,0.0,0.0,0.0,0.0,,,,
-Search Network,Search Android A,Concept 327,2,0,0,0.0,1,,0.0,0.0,,,,,,,,,,,,,,,,0.0,0.0,0.0,0.0,0.0,,,,
-Search Network,Search Android A,Concept 319,6,0,0,0.0,6,,0.0,0.0,,,,,,,,,,,,,,,,0.0,0.0,0.0,0.0,0.0,,,,
-Search Network,Search Android A,Concept 314,4,0,0,0.0,3,,0.0,0.0,,,,,,,,,,,,,,,,0.0,0.0,0.0,0.0,0.0,,,,
-Search Network,Search Android A,Concept 328,1,0,0,0.0,1,,0.0,0.0,,,,,,,,,,,,,,,,0.0,0.0,0.0,0.0,0.0,,,,
-Search Network,Search Android A,Concept 346,14,0,0,0.0,3,,0.0,0.0,,,,,,,,,,,,,,,,0.0,0.0,0.0,0.0,0.0,,,,
-Search Network,Search Android A,Concept 345,16,0,0,0.0,2,,0.0,0.0,,,,,,,,,,,,,,,,0.0,0.0,0.0,0.0,0.0,,,,
-Search Network,Search Android A,Concept 344,5,0,0,0.0,2,,0.0,0.0,,,,,,,,,,,,,,,,0.0,0.0,0.0,0.0,0.0,,,,
-Search Network,Search Android A,Concept 342,4,0,0,0.0,2,,0.0,0.0,,,,,,,,,,,,,,,,0.0,0.0,0.0,0.0,0.0,,,,
-Search Network,Search Android A,Concept 34,1,0,0,0.0,1,,0.0,0.0,,,,,,,,,,,,,,,,0.0,0.0,0.0,0.0,0.0,,,,
-Search Network,Search Android A,Concept 340,1,0,0,0.0,1,,0.0,0.0,,,,,,,,,,,,,,,,0.0,0.0,0.0,0.0,0.0,,,,
-Search Network,Search Android A,Concept 348,14,0,0,0.0,3,,0.0,0.0,,,,,,,,,,,,,,,,0.0,0.0,0.0,0.0,0.0,,,,
-Search Network,Search Android A,Concept 49,1,0,0,0.0,1,,0.0,0.0,,,,,,,,,,,,,,,,0.0,0.0,0.0,0.0,0.0,,,,
+Game Network,Game iOS A,Concept 307,10463,9353,251,447.96999999999997,14,1.7847410358565736,23.989295613112873,0.8939118799579471,234.0,230.0,0.0,234.0,56.0,218.0,23.0,5599.0,102.0265,0.23931623931623933,0.10550458715596331,23.927350427350426,0.43601068376068375,0.9829059829059829,0.0,0,0,447.96999999999997,98.1457,419.57,0.23391972733989563,Keep,enough impressions and no deactivation signal,
+Game Network,Game iOS B,Concept 326,26005,23863,339,282.76,14,0.8341002949852507,13.035954624110747,0.9176312247644683,306.0,303.0,0.0,306.0,83.0,275.0,23.0,10680.0,75.05279999999999,0.27124183006535946,0.08363636363636363,34.90196078431372,0.24527058823529407,0.9901960784313726,0.0,0,0,282.76,70.7718,263.65,0.26843087426512424,Keep,enough impressions and no deactivation signal,
+Game Network,Game Android E,Concept 312,930,611,34,76.1,11,2.238235294117647,36.55913978494624,0.656989247311828,29.0,27.0,0.0,29.0,1.0,28.0,2.0,464.0,11.3106,0.034482758620689655,0.07142857142857142,16.0,0.39002068965517245,0.9310344827586207,0.0,0,0,76.1,10.7366,76.1,0.14108541392904073,No delivery today - paused?,"only 930 impressions (needs 7,000)",2025-11-23
+Game Network,Game iOS A,Concept 23,1406,1356,27,50.71,14,1.8781481481481481,19.203413940256045,0.9644381223328592,33.0,32.0,0.0,33.0,9.0,27.0,0.0,605.0,13.024,0.2727272727272727,0.0,18.333333333333332,0.39466666666666667,0.9696969696969697,0.0,0,0,50.71,11.2266,49.59,0.2263883847549909,Too early to judge,"only 1,406 impressions (needs 7,000)",
+Game Network,Game iOS B,Concept 336,4474,4064,47,43.44,10,0.9242553191489361,10.505140813589628,0.9083594099240053,55.0,54.0,0.0,55.0,13.0,34.0,2.0,1650.0,22.6028,0.23636363636363636,0.058823529411764705,30.0,0.41096,0.9818181818181818,0.0,0,0,43.44,20.671,33.82,0.6112063867534003,Too early to judge,"only 4,474 impressions (needs 7,000)",
+Search Network,Search Android A,Concept 267,1324,36,26,35.98,14,1.3838461538461537,19.637462235649547,0.027190332326283987,,,,,,,,,,,,,,,,0,0,35.98,0.0,33.12,0.0,Too early to judge,"only 1,324 impressions (needs 7,000)",
+Game Network,Game iOS A,Concept 325,1092,923,13,29.23,13,2.2484615384615383,11.904761904761905,0.8452380952380952,15.0,15.0,0.0,15.0,6.0,7.0,1.0,513.0,6.6058,0.4,0.14285714285714285,34.2,0.4403866666666667,1.0,0.0,0,0,29.23,4.7884,24.05,0.1991018711018711,Too early to judge,"only 1,092 impressions (needs 7,000)",
+Game Network,Game iOS B,Concept 309,3090,2729,38,28.3,14,0.7447368421052631,12.297734627831716,0.8831715210355987,33.0,33.0,0.0,33.0,5.0,31.0,1.0,857.0,5.2752,0.15151515151515152,0.03225806451612903,25.96969696969697,0.15985454545454544,1.0,0.0,0,0,28.3,5.2752,27.77,0.1899603889088945,Too early to judge,"only 3,090 impressions (needs 7,000)",
+Game Network,Game Android E,Concept 313,483,403,9,26.29,5,2.921111111111111,18.633540372670808,0.8343685300207039,13.0,13.0,0.0,13.0,2.0,13.0,0.0,258.0,6.0,0.15384615384615385,0.0,19.846153846153847,0.46153846153846156,1.0,0.0,0,0,26.29,6.0,26.29,0.2282236591860023,No delivery today - paused?,"only 483 impressions (needs 7,000)",2025-11-17
+Game Network,Game Android E,Concept 349,135,91,8,19.59,9,2.44875,59.25925925925926,0.674074074074074,8.0,8.0,0.0,8.0,2.0,1.0,0.0,185.0,5.011,0.25,0.0,23.125,0.626375,1.0,0.0,0,0,19.59,1.6458,8.49,0.19385159010600705,Too early to judge,"only 135 impressions (needs 7,000)",
+Game Network,Game iOS B,Concept 24,2630,2464,17,17.15,14,1.0088235294117647,6.4638783269961975,0.9368821292775665,13.0,13.0,0.0,13.0,5.0,8.0,1.0,400.0,2.7682,0.38461538461538464,0.125,30.76923076923077,0.21293846153846155,1.0,0.0,0,0,17.15,2.7682,16.14,0.1715117719950434,Too early to judge,"only 2,630 impressions (needs 7,000)",
+Game Network,Game iOS A,Concept 241,416,392,6,17.1,5,2.85,14.423076923076923,0.9423076923076923,3.0,3.0,0.0,3.0,0.0,3.0,0.0,48.0,0.6880999999999999,0.0,0.0,16.0,0.22936666666666664,1.0,0.0,0,0,17.1,0.6880999999999999,17.1,0.04023976608187134,No delivery today - paused?,"only 416 impressions (needs 7,000)",2025-11-17
+Search Network,Search Android A,Concept 239,175,19,5,15.5,14,3.1,28.571428571428573,0.10857142857142857,,,,,,,,,,,,,,,,0,0,15.5,0.0,14.22,0.0,Too early to judge,"only 175 impressions (needs 7,000)",
+Game Network,Game iOS B,Concept 222,1011,996,12,14.290000000000001,5,1.1908333333333334,11.869436201780415,0.9851632047477745,11.0,11.0,0.0,11.0,1.0,11.0,0.0,95.0,1.399,0.09090909090909091,0.0,8.636363636363637,0.12718181818181817,1.0,0.0,0,0,14.290000000000001,1.399,14.290000000000001,0.09790062981105668,No delivery today - paused?,"only 1,011 impressions (needs 7,000)",2025-11-17
+Game Network,Game iOS A,Concept 335,701,595,8,14.02,10,1.7525,11.412268188302425,0.8487874465049928,10.0,9.0,0.0,10.0,3.0,10.0,0.0,376.0,4.5447,0.3,0.0,37.6,0.45447,0.9,0.0,0,0,14.02,4.5447,12.5,0.36357599999999995,Too early to judge,"only 701 impressions (needs 7,000)",
+Game Network,Game Android E,Concept 350,117,88,6,12.71,8,2.1183333333333336,51.282051282051285,0.7521367521367521,8.0,8.0,0.0,8.0,3.0,1.0,0.0,166.0,3.679,0.375,0.0,20.75,0.459875,1.0,0.0,0,0,12.71,1.4375,2.52,0.5704365079365079,Too early to judge,"only 117 impressions (needs 7,000)",
+Game Network,Game Android E,Concept 338,193,124,3,7.1499999999999995,10,2.3833333333333333,15.544041450777202,0.6424870466321243,4.0,4.0,0.0,4.0,3.0,1.0,0.0,101.0,1.2908,0.75,0.0,25.25,0.3227,1.0,0.0,0,0,7.1499999999999995,0.0,5.4799999999999995,0.0,Too early to judge,"only 193 impressions (needs 7,000)",
+Search Network,Search Android A,Concept 277,92,0,0,4.88,8,,0.0,0.0,,,,,,,,,,,,,,,,0,0,4.88,0.0,4.88,0.0,No delivery today - paused?,"only 92 impressions (needs 7,000)",2025-11-20
+Search Network,Search Android A,Concept 35,73,6,1,2.92,14,2.92,13.698630136986301,0.0821917808219178,,,,,,,,,,,,,,,,0,0,2.92,0.0,2.91,0.0,Too early to judge,"only 73 impressions (needs 7,000)",
+Search Network,Search Android A,Concept 58,31,0,0,2.46,11,,0.0,0.0,,,,,,,,,,,,,,,,0,0,2.46,0.0,2.46,0.0,No delivery today - paused?,"only 31 impressions (needs 7,000)",2025-11-24
+Game Network,Game iOS B,Concept 337,909,758,4,2.35,10,0.5875,4.400440044004401,0.8338833883388339,6.0,6.0,0.0,6.0,2.0,5.0,0.0,170.0,1.767,0.3333333333333333,0.0,28.333333333333332,0.2945,1.0,0.0,0,0,2.35,1.767,2.35,0.7519148936170212,Too early to judge,"only 909 impressions (needs 7,000)",
+Game Network,Game iOS A,Concept 334,136,123,0,1.86,10,,0.0,0.9044117647058824,1.0,1.0,0.0,1.0,1.0,0.0,0.0,78.0,0.5616,1.0,,78.0,0.5616,1.0,0.0,0,0,1.86,0.0,0.0,,Too early to judge,"only 136 impressions (needs 7,000)",
+Search Network,Search Android A,Concept 229,11,1,1,1.56,9,1.56,90.9090909090909,0.09090909090909091,,,,,,,,,,,,,,,,0,0,1.56,0.0,1.56,0.0,No delivery today - paused?,"only 11 impressions (needs 7,000)",2025-11-25
+Search Network,Search Android A,Concept 149,92,3,2,1.44,14,0.72,21.73913043478261,0.03260869565217391,,,,,,,,,,,,,,,,0,0,1.44,0.0,1.33,0.0,Too early to judge,"only 92 impressions (needs 7,000)",
+Game Network,Game iOS B,Concept 310,60,52,0,1.4300000000000002,5,,0.0,0.8666666666666667,1.0,1.0,0.0,1.0,0.0,1.0,0.0,42.0,0.1892,0.0,0.0,42.0,0.1892,1.0,0.0,0,0,1.4300000000000002,0.1892,1.4300000000000002,0.1323076923076923,No delivery today - paused?,"only 60 impressions (needs 7,000)",2025-11-17
+Search Network,Search Android A,Concept 266,4,1,0,1.4,1,,0.0,0.25,,,,,,,,,,,,,,,,0,0,1.4,0.0,1.4,0.0,No delivery today - paused?,"only 4 impressions (needs 7,000)",2025-11-13
+Search Network,Search Android A,Concept 302,3,0,0,1.37,3,,0.0,0.0,,,,,,,,,,,,,,,,0,0,1.37,0.0,1.37,0.0,No delivery today - paused?,"only 3 impressions (needs 7,000)",2025-11-15
+Search Network,Search Android A,Concept 343,15,1,0,1.23,6,,0.0,0.06666666666666667,,,,,,,,,,,,,,,,0,0,1.23,0.0,0.31999999999999995,0.0,Too early to judge,"only 15 impressions (needs 7,000)",
+Search Network,Search Android A,Concept 317,45,0,0,1.2,12,,0.0,0.0,,,,,,,,,,,,,,,,0,0,1.2,0.0,1.2,0.0,Too early to judge,"only 45 impressions (needs 7,000)",
+Search Network,Search Android A,Concept 276,34,0,0,1.1,8,,0.0,0.0,,,,,,,,,,,,,,,,0,0,1.1,0.0,1.1,0.0,No delivery today - paused?,"only 34 impressions (needs 7,000)",2025-11-20
+Game Network,Game Android E,Concept 311,85,64,0,1.08,5,,0.0,0.7529411764705882,,,,,,,,,,,,,,,,0,0,1.08,0.0,1.08,0.0,No delivery today - paused?,"only 85 impressions (needs 7,000)",2025-11-17
+Search Network,Search Android A,Concept 303,3,1,0,0.83,2,,0.0,0.3333333333333333,,,,,,,,,,,,,,,,0,0,0.83,0.0,0.83,0.0,No delivery today - paused?,"only 3 impressions (needs 7,000)",2025-11-15
+Search Network,Search Android A,Concept 297,1,0,0,0.61,1,,0.0,0.0,,,,,,,,,,,,,,,,0,0,0.61,0.0,0.61,0.0,No delivery today - paused?,"only 1 impressions (needs 7,000)",2025-11-13
+Search Network,Search Android A,Concept 287,3,0,0,0.53,3,,0.0,0.0,,,,,,,,,,,,,,,,0,0,0.53,0.0,0.53,0.0,No delivery today - paused?,"only 3 impressions (needs 7,000)",2025-11-18
+Search Network,Search Android A,Concept 66,6,1,0,0.42,6,,0.0,0.16666666666666666,,,,,,,,,,,,,,,,0,0,0.42,0.0,0.42,0.0,No delivery today - paused?,"only 6 impressions (needs 7,000)",2025-11-24
+Search Network,Search Android A,Concept 148,14,0,0,0.39,8,,0.0,0.0,,,,,,,,,,,,,,,,0,0,0.39,0.0,0.39,0.0,No delivery today - paused?,"only 14 impressions (needs 7,000)",2025-11-25
+Search Network,Search Android A,Concept 73,34,1,0,0.35,12,,0.0,0.029411764705882353,,,,,,,,,,,,,,,,0,0,0.35,0.0,0.35,0.0,No delivery today - paused?,"only 34 impressions (needs 7,000)",2025-11-24
+Search Network,Search Android A,Concept 45,48,1,0,0.16,13,,0.0,0.020833333333333332,,,,,,,,,,,,,,,,0,0,0.16,0.0,0.16,0.0,Too early to judge,"only 48 impressions (needs 7,000)",
+Search Network,Search Android A,Concept 323,10,0,0,0.12,7,,0.0,0.0,,,,,,,,,,,,,,,,0,0,0.12,0.0,0.12,0.0,No delivery today - paused?,"only 10 impressions (needs 7,000)",2025-11-23
+Search Network,Search Android A,Concept 305,9,0,0,0.11,6,,0.0,0.0,,,,,,,,,,,,,,,,0,0,0.11,0.0,0.11,0.0,No delivery today - paused?,"only 9 impressions (needs 7,000)",2025-11-19
+Search Network,Search Android A,Concept 320,11,0,0,0.11,6,,0.0,0.0,,,,,,,,,,,,,,,,0,0,0.11,0.0,0.11,0.0,No delivery today - paused?,"only 11 impressions (needs 7,000)",2025-11-21
+Search Network,Search Android A,Concept 318,1,0,0,0.08,1,,0.0,0.0,,,,,,,,,,,,,,,,0,0,0.08,0.0,0.08,0.0,No delivery today - paused?,"only 1 impressions (needs 7,000)",2025-11-14
+Search Network,Search Android A,Concept 347,5,0,0,0.07,3,,0.0,0.0,,,,,,,,,,,,,,,,0,0,0.07,0.0,0.07,0.0,No delivery today - paused?,"only 5 impressions (needs 7,000)",2025-11-20
+Search Network,Search Android A,Concept 324,8,0,0,0.05,5,,0.0,0.0,,,,,,,,,,,,,,,,0,0,0.05,0.0,0.05,0.0,No delivery today - paused?,"only 8 impressions (needs 7,000)",2025-11-19
+Search Network,Search Android A,Concept 329,2,0,0,0.04,2,,0.0,0.0,,,,,,,,,,,,,,,,0,0,0.04,0.0,0.01,0.0,Too early to judge,"only 2 impressions (needs 7,000)",
+Search Network,Search Android A,Concept 319,7,0,0,0.02,7,,0.0,0.0,,,,,,,,,,,,,,,,0,0,0.02,0.0,0.0,,No delivery today - paused?,"only 7 impressions (needs 7,000)",2025-11-25
+Search Network,Search Android A,Concept 280,2,0,0,0.02,2,,0.0,0.0,,,,,,,,,,,,,,,,0,0,0.02,0.0,0.01,0.0,No delivery today - paused?,"only 2 impressions (needs 7,000)",2025-11-25
+Search Network,Search Android A,Concept 252,3,0,0,0.01,3,,0.0,0.0,,,,,,,,,,,,,,,,0,0,0.01,0.0,0.01,0.0,No delivery today - paused?,"only 3 impressions (needs 7,000)",2025-11-24
+Search Network,Search Android A,Concept 322,7,0,0,0.01,5,,0.0,0.0,,,,,,,,,,,,,,,,0,0,0.01,0.0,0.01,0.0,No delivery today - paused?,"only 7 impressions (needs 7,000)",2025-11-19
+Search Network,Search Android A,Concept 193,6,0,0,0.01,4,,0.0,0.0,,,,,,,,,,,,,,,,0,0,0.01,0.0,0.01,0.0,Too early to judge,"only 6 impressions (needs 7,000)",
+Search Network,Search Android A,Concept 295,1,0,0,0.01,1,,0.0,0.0,,,,,,,,,,,,,,,,0,0,0.01,0.0,0.01,0.0,No delivery today - paused?,"only 1 impressions (needs 7,000)",2025-11-13
+Search Network,Search Android A,Concept 341,28,0,0,0.01,8,,0.0,0.0,,,,,,,,,,,,,,,,0,0,0.01,0.0,0.01,0.0,No delivery today - paused?,"only 28 impressions (needs 7,000)",2025-11-25
+Search Network,Search Android A,Concept 321,6,0,0,0.01,4,,0.0,0.0,,,,,,,,,,,,,,,,0,0,0.01,0.0,0.01,0.0,No delivery today - paused?,"only 6 impressions (needs 7,000)",2025-11-19
+Game Network,Game iOS A,Concept 308,8,8,0,0.0,1,,0.0,1.0,,,,,,,,,,,,,,,,0,0,0.0,0.0,0.0,,No delivery today - paused?,"only 8 impressions (needs 7,000)",2025-11-13
+Search Network,Search Android A,Concept 269,4,0,0,0.0,3,,0.0,0.0,,,,,,,,,,,,,,,,0,0,0.0,0.0,0.0,,No delivery today - paused?,"only 4 impressions (needs 7,000)",2025-11-16
+Search Network,Search Android A,Concept 270,3,0,0,0.0,3,,0.0,0.0,,,,,,,,,,,,,,,,0,0,0.0,0.0,0.0,,No delivery today - paused?,"only 3 impressions (needs 7,000)",2025-11-19
+Search Network,Search Android A,Concept 292,12,0,0,0.0,6,,0.0,0.0,,,,,,,,,,,,,,,,0,0,0.0,0.0,0.0,,No delivery today - paused?,"only 12 impressions (needs 7,000)",2025-11-20
+Search Network,Search Android A,Concept 296,4,0,0,0.0,3,,0.0,0.0,,,,,,,,,,,,,,,,0,0,0.0,0.0,0.0,,No delivery today - paused?,"only 4 impressions (needs 7,000)",2025-11-20
+Search Network,Search Android A,Concept 271,1,0,0,0.0,1,,0.0,0.0,,,,,,,,,,,,,,,,0,0,0.0,0.0,0.0,,No delivery today - paused?,"only 1 impressions (needs 7,000)",2025-11-13
+Search Network,Search Android A,Concept 281,1,0,0,0.0,1,,0.0,0.0,,,,,,,,,,,,,,,,0,0,0.0,0.0,0.0,,No delivery today - paused?,"only 1 impressions (needs 7,000)",2025-11-14
+Search Network,Search Android A,Concept 282,2,0,0,0.0,1,,0.0,0.0,,,,,,,,,,,,,,,,0,0,0.0,0.0,0.0,,No delivery today - paused?,"only 2 impressions (needs 7,000)",2025-11-13
+Search Network,Search Android A,Concept 286,5,0,0,0.0,4,,0.0,0.0,,,,,,,,,,,,,,,,0,0,0.0,0.0,0.0,,No delivery today - paused?,"only 5 impressions (needs 7,000)",2025-11-25
+Search Network,Search Android A,Concept 304,2,0,0,0.0,2,,0.0,0.0,,,,,,,,,,,,,,,,0,0,0.0,0.0,0.0,,No delivery today - paused?,"only 2 impressions (needs 7,000)",2025-11-25
+Search Network,Search Android A,Concept 289,2,0,0,0.0,1,,0.0,0.0,,,,,,,,,,,,,,,,0,0,0.0,0.0,0.0,,No delivery today - paused?,"only 2 impressions (needs 7,000)",2025-11-13
+Search Network,Search Android A,Concept 333,1,0,0,0.0,1,,0.0,0.0,,,,,,,,,,,,,,,,0,0,0.0,0.0,0.0,,No delivery today - paused?,"only 1 impressions (needs 7,000)",2025-11-17
+Search Network,Search Android A,Concept 332,2,0,0,0.0,2,,0.0,0.0,,,,,,,,,,,,,,,,0,0,0.0,0.0,0.0,,No delivery today - paused?,"only 2 impressions (needs 7,000)",2025-11-19
+Search Network,Search Android A,Concept 327,2,0,0,0.0,1,,0.0,0.0,,,,,,,,,,,,,,,,0,0,0.0,0.0,0.0,,No delivery today - paused?,"only 2 impressions (needs 7,000)",2025-11-16
+Search Network,Search Android A,Concept 314,4,0,0,0.0,3,,0.0,0.0,,,,,,,,,,,,,,,,0,0,0.0,0.0,0.0,,No delivery today - paused?,"only 4 impressions (needs 7,000)",2025-11-22
+Search Network,Search Android A,Concept 331,3,0,0,0.0,2,,0.0,0.0,,,,,,,,,,,,,,,,0,0,0.0,0.0,0.0,,No delivery today - paused?,"only 3 impressions (needs 7,000)",2025-11-22
+Search Network,Search Android A,Concept 328,1,0,0,0.0,1,,0.0,0.0,,,,,,,,,,,,,,,,0,0,0.0,0.0,0.0,,No delivery today - paused?,"only 1 impressions (needs 7,000)",2025-11-16
+Search Network,Search Android A,Concept 346,14,0,0,0.0,3,,0.0,0.0,,,,,,,,,,,,,,,,0,0,0.0,0.0,0.0,,No delivery today - paused?,"only 14 impressions (needs 7,000)",2025-11-20
+Search Network,Search Android A,Concept 345,16,0,0,0.0,2,,0.0,0.0,,,,,,,,,,,,,,,,0,0,0.0,0.0,0.0,,No delivery today - paused?,"only 16 impressions (needs 7,000)",2025-11-19
+Search Network,Search Android A,Concept 344,5,0,0,0.0,2,,0.0,0.0,,,,,,,,,,,,,,,,0,0,0.0,0.0,0.0,,No delivery today - paused?,"only 5 impressions (needs 7,000)",2025-11-19
+Search Network,Search Android A,Concept 342,4,0,0,0.0,2,,0.0,0.0,,,,,,,,,,,,,,,,0,0,0.0,0.0,0.0,,No delivery today - paused?,"only 4 impressions (needs 7,000)",2025-11-19
+Search Network,Search Android A,Concept 34,1,0,0,0.0,1,,0.0,0.0,,,,,,,,,,,,,,,,0,0,0.0,0.0,0.0,,No delivery today - paused?,"only 1 impressions (needs 7,000)",2025-11-18
+Search Network,Search Android A,Concept 340,1,0,0,0.0,1,,0.0,0.0,,,,,,,,,,,,,,,,0,0,0.0,0.0,0.0,,No delivery today - paused?,"only 1 impressions (needs 7,000)",2025-11-18
+Search Network,Search Android A,Concept 348,14,0,0,0.0,3,,0.0,0.0,,,,,,,,,,,,,,,,0,0,0.0,0.0,0.0,,No delivery today - paused?,"only 14 impressions (needs 7,000)",2025-11-20
+Search Network,Search Android A,Concept 49,1,0,0,0.0,1,,0.0,0.0,,,,,,,,,,,,,,,,0,0,0.0,0.0,0.0,,No delivery today - paused?,"only 1 impressions (needs 7,000)",2025-11-13

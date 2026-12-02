@@ -85,6 +85,7 @@ def load(data: Path, analysis: Path):
     if not months:
         return None
     creative = pd.concat([pd.read_csv(data / f"creative_daily_{m}.csv", parse_dates=["date"]) for m in months])
+    creative["date"] = pd.to_datetime(creative["date"])   # an empty month file (partial first day) turns the column into text
     players = pd.concat([pd.read_csv(analysis / m / "player_metrics.csv", parse_dates=["install_timestamp"],
                                      keep_default_na=False, na_values=[""]) for m in months])
     players["quality_flag"] = players["quality_flag"].fillna("").astype(str)
@@ -434,6 +435,7 @@ def main() -> None:
     months, creative, players, first, status = loaded
     through = date.fromisoformat(status["data_through_demo_date"])
     campaign_daily = pd.concat([pd.read_csv(args.data / f"campaign_daily_{m}.csv", parse_dates=["date"]) for m in months])
+    campaign_daily["date"] = pd.to_datetime(campaign_daily["date"])
     events = pd.concat([pd.read_csv(args.data / f"events_{m}.csv", usecols=["device_id", "event_timestamp", "install_timestamp", "revenue_usd"],
                                     parse_dates=["event_timestamp", "install_timestamp"]) for m in months])
     out_root = args.output

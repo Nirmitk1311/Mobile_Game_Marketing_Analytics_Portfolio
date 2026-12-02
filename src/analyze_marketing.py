@@ -82,7 +82,8 @@ def analyze_month(month: str, data_dir: Path, output_dir: Path) -> dict:
         "iap_revenue_usd": float(player_metrics["iap_revenue_usd"].sum()),
         "total_revenue_usd": float(player_metrics["total_revenue_usd"].sum()),
     }
-    overall["roas"] = overall["total_revenue_usd"] / overall["spend_usd"]
+    # A month can hold only a partial first day whose spend is not reported yet (spend 0) -> ROAS not defined.
+    overall["roas"] = overall["total_revenue_usd"] / overall["spend_usd"] if overall["spend_usd"] > 0 else None
     for day in RETENTION_DAYS:
         eligible = int(player_metrics[f"d{day}_eligible"].sum())
         returned = int(player_metrics[f"d{day}_returned"].sum())

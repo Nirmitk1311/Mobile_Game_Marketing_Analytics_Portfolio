@@ -1,0 +1,45 @@
+{
+  "week_end": "2025-12-03",
+  "quality_window": [
+    "2025-11-20",
+    "2025-12-03"
+  ],
+  "new_creative_window": [
+    "2025-11-27",
+    "2025-12-03"
+  ],
+  "data_through": "2025-12-02",
+  "spend_data_through": "2025-12-01",
+  "estimated_installs": 20,
+  "estimated_spend_usd": 32.27,
+  "complete": false,
+  "creatives_in_quality_window": 88,
+  "new_creatives": 12,
+  "unnamed_new_assets": {
+    "count": 3,
+    "impressions": 5,
+    "installs": 0,
+    "spend_usd": 0.04
+  },
+  "players": 464,
+  "tracking_coverage": 0.9547413793103449,
+  "flagged_share": 0.0,
+  "ghost_install_disputes": [],
+  "lowest_tracking_coverage": {
+    "source": "Search Network",
+    "platform": "Android",
+    "tracking_coverage": 0.8918918918918919
+  },
+  "paused_resumed_excluded": 23,
+  "paused_today": 0,
+  "ended_creatives": 0,
+  "ended_wrong_decisions": 0,
+  "d30_roas": {
+    "window": [
+      "2025-10-20",
+      "2025-11-02"
+    ],
+    "d7_roas": 0.18594862826303873,
+    "d30_roas": 0.19104545991008876
+  }
+}

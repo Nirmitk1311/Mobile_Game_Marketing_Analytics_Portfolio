@@ -21,7 +21,7 @@ The pipeline:
 
 ## Cohort rules
 
-Retention follows Mixpanel's rule: 24-hour windows from the exact install time, and a player is retained on Day N if they did any event in that window (Singular's dashboard counts calendar days instead, so it reports higher numbers, especially for Day 1). A player enters a day-specific denominator only when the reporting month contains enough observation time for that player to mature to the requested day. For a month that is still refreshing daily, a player counts for Day N only after Day N has been fully observed.
+Retention follows Mixpanel's rule: 24-hour windows from the exact install time, and a player is retained on Day N if they did any event in that window (Singular's dashboard counts calendar days instead, so it reports higher numbers, especially for Day 1). A player enters a day-specific denominator only when the reporting month contains enough observation time for that player to mature to the requested day. For a month that is still refreshing daily, a player counts for Day N only after Day N has been fully observed. A new month can start with only its partial first day (spend and impressions not reported yet, no creative rows): its ROAS is left empty instead of dividing by zero, and its charts and Word report are skipped until the first cohort reaches Day 7.
 
 ## Campaign analysis
 
