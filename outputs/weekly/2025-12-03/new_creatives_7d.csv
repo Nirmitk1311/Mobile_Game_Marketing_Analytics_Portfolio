@@ -1,13 +1,17 @@
 source,campaign,creative,impressions,clicks,installs,spend_usd,days_live,cpi_usd,ipm,ctr,first_impression_date,est_installs,est_spend_usd,campaign_cpi_benchmark,status,decision,decision_detail
-Game Network,Game iOS B,Concept 408,231,181,0,0.0,5,,0.0,0.7835497835497836,2025-11-27,0.0,0.0,0.9342424242424242,in progress (day 6 of 7),,
-Game Network,Game iOS B,Concept 407,179,149,1,1.7,5,1.7,5.58659217877095,0.8324022346368715,2025-11-27,0.2,0.34,0.9342424242424242,in progress (day 6 of 7),,
-Search Network,Search Android A,Concept 399,6,0,0,0.3,4,,0.0,0.0,2025-11-27,0.0,0.075,,in progress (day 6 of 7),,
-Search Network,Search Android A,Concept 397,5,0,0,0.09999999999999999,3,,0.0,0.0,2025-11-27,0.0,0.03333333333333333,,in progress (day 6 of 7),,
-Game Network,Game iOS A,Concept 405,403,357,7,13.899999999999999,4,1.9857142857142855,17.3697270471464,0.8858560794044665,2025-11-28,1.75,3.4749999999999996,1.9789999999999999,in progress (day 6 of 7),,
-Game Network,Game iOS A,Concept 404,135,118,1,2.2800000000000002,4,2.2800000000000002,7.407407407407407,0.8740740740740741,2025-11-28,0.25,0.5700000000000001,1.9789999999999999,in progress (day 6 of 7),,
-Search Network,Search Android A,Concept 396,59,2,2,1.4300000000000002,4,0.7150000000000001,33.898305084745765,0.03389830508474576,2025-11-28,0.5,0.35750000000000004,,in progress (day 6 of 7),,
-Search Network,Search Android A,Concept 402,10,0,0,0.36,4,,0.0,0.0,2025-11-28,0.0,0.09,,in progress (day 6 of 7),,
-Search Network,Search Android A,Concept 401,9,0,0,0.04,3,,0.0,0.0,2025-11-28,0.0,0.013333333333333334,,in progress (day 6 of 7),,
-Search Network,Search Android A,Concept 281,1,0,0,0.0,1,,0.0,0.0,2025-11-30,0.0,0.0,,in progress (day 6 of 7),,
-Search Network,Search Android A,Concept 395,1,0,0,0.01,1,,0.0,0.0,2025-11-30,0.0,0.0,,in progress (day 6 of 7),,
-Search Network,Search Android A,Concept 400,1,0,0,0.0,1,,0.0,0.0,2025-11-30,0.0,0.0,,in progress (day 6 of 7),,
+Game Network,Game iOS B,Concept 408,259,202,0,0.0,6,,0.0,0.7799227799227799,2025-11-27,0.0,0.0,0.9985365853658537,final,Extend 1 week,"needs 50 installs and 5,000 impressions"
+Game Network,Game iOS B,Concept 407,230,188,1,2.08,6,2.08,4.3478260869565215,0.8173913043478261,2025-11-27,0.16666666666666666,0.3466666666666667,0.9985365853658537,final,Extend 1 week,"needs 50 installs and 5,000 impressions"
+Search Network,Search Android A,Concept 399,7,0,0,0.3,5,,0.0,0.0,2025-11-27,0.0,0.06,1.688,final,Extend 1 week,"needs 50 installs and 5,000 impressions"
+Search Network,Search Android A,Concept 397,5,0,0,0.09999999999999999,3,,0.0,0.0,2025-11-27,0.0,0.0,1.688,final,Extend 1 week,"needs 50 installs and 5,000 impressions"
+Game Network,Game iOS A,Concept 405,491,425,8,14.98,5,1.8725,16.293279022403258,0.8655804480651731,2025-11-28,1.6,2.9960000000000004,1.9672727272727273,final,Extend 1 week,"needs 50 installs and 5,000 impressions"
+Game Network,Game iOS A,Concept 404,168,147,1,2.67,5,2.67,5.9523809523809526,0.875,2025-11-28,0.2,0.534,1.9672727272727273,final,Extend 1 week,"needs 50 installs and 5,000 impressions"
+Search Network,Search Android A,Concept 396,70,2,2,1.61,5,0.805,28.571428571428573,0.02857142857142857,2025-11-28,0.4,0.32200000000000006,1.688,final,Extend 1 week,"needs 50 installs and 5,000 impressions"
+Search Network,Search Android A,Concept 401,11,0,0,0.06,4,,0.0,0.0,2025-11-28,0.0,0.015,1.688,final,Extend 1 week,"needs 50 installs and 5,000 impressions"
+Search Network,Search Android A,Concept 402,10,0,0,0.36,4,,0.0,0.0,2025-11-28,0.0,0.0,1.688,final,Extend 1 week,"needs 50 installs and 5,000 impressions"
+Search Network,Search Android A,Concept 281,1,0,0,0.0,1,,0.0,0.0,2025-11-30,0.0,0.0,1.688,final,Extend 1 week,"needs 50 installs and 5,000 impressions"
+Search Network,Search Android A,Concept 395,1,0,0,0.01,1,,0.0,0.0,2025-11-30,0.0,0.0,1.688,final,Extend 1 week,"needs 50 installs and 5,000 impressions"
+Search Network,Search Android A,Concept 400,1,0,0,0.0,1,,0.0,0.0,2025-11-30,0.0,0.0,1.688,final,Extend 1 week,"needs 50 installs and 5,000 impressions"
+Game Network,Game Android E,Concept 415,20,13,2,4.96,1,2.48,100.0,0.65,2025-12-02,2.0,4.96,1.926,final,Extend 1 week,"needs 50 installs and 5,000 impressions"
+Game Network,Game Android E,Concept 416,2,2,0,0.0,1,,0.0,1.0,2025-12-02,0.0,0.0,1.926,final,Extend 1 week,"needs 50 installs and 5,000 impressions"
+Game Network,Game Android E,Concept 414,1,1,0,0.0,1,,0.0,1.0,2025-12-02,0.0,0.0,1.926,final,Extend 1 week,"needs 50 installs and 5,000 impressions"
+Game Network,Game Android E,Concept 417,1,1,0,0.0,1,,0.0,1.0,2025-12-02,0.0,0.0,1.926,final,Extend 1 week,"needs 50 installs and 5,000 impressions"
