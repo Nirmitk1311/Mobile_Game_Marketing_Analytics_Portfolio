@@ -8,38 +8,38 @@
     "2025-11-27",
     "2025-12-03"
   ],
-  "data_through": "2025-12-03",
-  "spend_data_through": "2025-12-02",
-  "estimated_installs": 22,
-  "estimated_spend_usd": 36.3,
+  "data_through": "2025-12-04",
+  "spend_data_through": "2025-12-03",
+  "estimated_installs": 0,
+  "estimated_spend_usd": 0.0,
   "complete": true,
   "creatives_in_quality_window": 88,
-  "new_creatives": 16,
+  "new_creatives": 17,
   "unnamed_new_assets": {
     "count": 3,
     "impressions": 5,
     "installs": 0,
     "spend_usd": 0.04
   },
-  "players": 490,
-  "tracking_coverage": 0.9816326530612245,
+  "players": 519,
+  "tracking_coverage": 0.9788053949903661,
   "flagged_share": 0.0,
   "ghost_install_disputes": [],
   "lowest_tracking_coverage": {
     "source": "Search Network",
     "platform": "Android",
-    "tracking_coverage": 0.9615384615384616
+    "tracking_coverage": 0.9625
   },
   "paused_resumed_excluded": 23,
-  "paused_today": 0,
-  "ended_creatives": 0,
-  "ended_wrong_decisions": 0,
+  "paused_today": 70,
+  "ended_creatives": 30,
+  "ended_wrong_decisions": 2,
   "d30_roas": {
     "window": [
       "2025-10-21",
       "2025-11-03"
     ],
-    "d7_roas": 0.18466983774641932,
-    "d30_roas": 0.18950996247555627
+    "d7_roas": 0.1848428729982559,
+    "d30_roas": 0.189689551292215
   }
 }

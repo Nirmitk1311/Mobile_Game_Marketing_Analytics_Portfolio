@@ -1,7 +1,7 @@
 source,platform,acquired_players,ghost_installs,ghost_share,billing_action
-Game Network,Android,410,134,0.3268,
+Game Network,Android,415,134,0.3229,
 Discovery Network,Android,167,14,0.0838,
-Search Network,Android,1183,75,0.0634,
+Search Network,Android,1185,75,0.0633,
 Store Search,iOS,490,31,0.0633,
 Social Network,iOS,914,54,0.0591,
-Game Network,iOS,2741,91,0.0332,
+Game Network,iOS,2752,91,0.0331,
