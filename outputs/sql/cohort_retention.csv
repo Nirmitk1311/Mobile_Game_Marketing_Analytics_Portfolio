@@ -1,14 +1,14 @@
 source,campaign,acquired_players,d1_eligible,d1_retention,d3_eligible,d3_retention,d7_eligible,d7_retention,d14_eligible,d14_retention
-Game Network,Game iOS B,837,826,0.2651,815,0.1963,782,0.078,535,0.0318
+Game Network,Game iOS B,837,826,0.2651,815,0.1963,782,0.078,536,0.0317
 Game Network,Game iOS A,689,673,0.2719,666,0.1712,643,0.0824,515,0.0466
 Game Network,Playable Broad,683,661,0.2678,614,0.2052,526,0.0894,364,0.0659
 Social Network,Social Gameplay,565,544,0.1765,508,0.1398,430,0.0767,291,0.055
 Game Network,Playable Premium,543,515,0.3087,477,0.2096,427,0.1288,290,0.069
 Store Search,Store Intent,472,464,0.3103,431,0.1995,373,0.1126,280,0.0607
 Search Network,Search Value Global,370,355,0.1803,332,0.1084,290,0.0517,184,0.0217
-Search Network,Search Android A,356,350,0.2571,335,0.2119,319,0.0815,236,0.0551
+Search Network,Search Android A,356,350,0.2571,335,0.2119,320,0.0813,236,0.0551
 Search Network,Search Value North,348,339,0.2212,314,0.1847,277,0.0722,193,0.0725
-Game Network,Game Android E,216,202,0.2228,189,0.1799,156,0.0256,111,0.0721
+Game Network,Game Android E,216,203,0.2266,189,0.1799,157,0.0318,111,0.0721
 Game Network,Game Android C,199,199,0.0452,199,0.0101,199,0.005,199,0.005
 Social Network,Social iOS C,180,180,0.2222,180,0.1444,180,0.0444,162,0.0247
 Discovery Network,Discovery Rewarded,167,167,0.1078,167,0.0719,167,0.0359,162,0.0247
