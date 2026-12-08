@@ -217,4 +217,6 @@ month,device_id,person_id,install_timestamp,source,campaign,creative,platform,re
 2025-12,SYN-202512-D6D50E87C697A,SYN-202512-P6D50E87C697A,2025-12-08 07:23:58,Game Network,Game iOS B,Concept 336,iOS,North America,False,active,True,
 2025-12,SYN-202512-D2916D11A7596,SYN-202512-P2916D11A7596,2025-12-08 07:36:13,Game Network,Game Android E,Concept 415,Android,Western Europe,False,active,True,
 2025-12,SYN-202512-D7B03EB3BDD39,SYN-202512-P7B03EB3BDD39,2025-12-08 08:01:24,Game Network,Game Android E,Concept 415,Android,APAC,False,active,True,
-2025-12,SYN-202512-DF06D9F8E905C,SYN-202512-PF06D9F8E905C,2025-12-08 08:20:42,Game Network,Game iOS B,Concept 336,iOS,North America,False,active,False,
+2025-12,SYN-202512-DF06D9F8E905C,SYN-202512-PF06D9F8E905C,2025-12-08 08:21:43,Game Network,Game iOS B,Concept 336,iOS,North America,False,active,True,
+2025-12,SYN-202512-D01A1607748C6,SYN-202512-P01A1607748C6,2025-12-08 09:34:59,Game Network,Game Android E,Campaign-level,Android,APAC,False,active,True,
+2025-12,SYN-202512-D7DF8940B4019,SYN-202512-P7DF8940B4019,2025-12-08 09:56:52,Game Network,Game iOS B,Campaign-level,iOS,North America,False,active,True,
