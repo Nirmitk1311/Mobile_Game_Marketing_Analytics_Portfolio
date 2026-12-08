@@ -8,38 +8,38 @@
     "2025-12-04",
     "2025-12-10"
   ],
-  "data_through": "2025-12-04",
-  "spend_data_through": "2025-12-03",
-  "estimated_installs": 16,
-  "estimated_spend_usd": 27.28,
+  "data_through": "2025-12-08",
+  "spend_data_through": "2025-12-07",
+  "estimated_installs": 21,
+  "estimated_spend_usd": 43.05,
   "complete": false,
   "creatives_in_quality_window": 65,
-  "new_creatives": 0,
+  "new_creatives": 1,
   "unnamed_new_assets": {
     "count": 0,
     "impressions": 0,
     "installs": 0,
     "spend_usd": 0.0
   },
-  "players": 174,
-  "tracking_coverage": 0.9712643678160919,
+  "players": 294,
+  "tracking_coverage": 0.9829931972789115,
   "flagged_share": 0.0,
   "ghost_install_disputes": [],
   "lowest_tracking_coverage": {
     "source": "Game Network",
     "platform": "iOS",
-    "tracking_coverage": 0.9655172413793104
+    "tracking_coverage": 0.9790209790209791
   },
-  "paused_resumed_excluded": 0,
+  "paused_resumed_excluded": 18,
   "paused_today": 0,
   "ended_creatives": 0,
   "ended_wrong_decisions": 0,
   "d30_roas": {
     "window": [
-      "2025-10-22",
-      "2025-11-04"
+      "2025-10-26",
+      "2025-11-08"
     ],
-    "d7_roas": 0.18393870910365465,
-    "d30_roas": 0.18924103079192692
+    "d7_roas": 0.18719145364681017,
+    "d30_roas": 0.19108062460495912
   }
 }

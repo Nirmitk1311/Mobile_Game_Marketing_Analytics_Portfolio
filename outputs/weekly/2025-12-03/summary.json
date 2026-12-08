@@ -8,7 +8,7 @@
     "2025-11-27",
     "2025-12-03"
   ],
-  "data_through": "2025-12-04",
+  "data_through": "2025-12-08",
   "spend_data_through": "2025-12-03",
   "estimated_installs": 0,
   "estimated_spend_usd": 0.0,
@@ -33,13 +33,13 @@
   "paused_resumed_excluded": 23,
   "paused_today": 70,
   "ended_creatives": 30,
-  "ended_wrong_decisions": 2,
+  "ended_wrong_decisions": 5,
   "d30_roas": {
     "window": [
       "2025-10-21",
       "2025-11-03"
     ],
-    "d7_roas": 0.1848398076211617,
-    "d30_roas": 0.18968606310448707
+    "d7_roas": 0.18253709167544785,
+    "d30_roas": 0.18727997892518441
   }
 }
